@@ -1,0 +1,60 @@
+/* 内观坐标 · 设计系统唯一来源
+   风格基调：温柔 / 治愈 / 极简 / 女性向
+   任何样式只允许引用本文件变量，禁止裸色值 */
+
+:root {
+  /* ---- 色板 ---- */
+  --c-bg: #FBF7F4;          /* 奶白底 */
+  --c-bg-soft: #F5EEE9;     /* 浅奶咖 */
+  --c-card: #FFFFFF;        /* 卡片白 */
+  --c-primary: #D9A5A0;     /* 雾粉（主色） */
+  --c-primary-deep: #C48B86;/* 雾粉深 */
+  --c-primary-soft: #F3E0DE;/* 雾粉浅底 */
+  --c-lilac: #B4A7CE;       /* 雾紫 */
+  --c-lilac-soft: #ECE7F4;  /* 雾紫浅底 */
+  --c-sage: #A8BBA8;        /* 鼠尾草绿 */
+  --c-sage-soft: #E9F0E9;   /* 鼠尾草浅底 */
+  --c-honey: #D9BC8A;       /* 蜜杏 */
+  --c-honey-soft: #F6EEDF;  /* 蜜杏浅底 */
+  --c-text: #4A4340;        /* 墨灰正文 */
+  --c-text-soft: #8A807B;   /* 次要文字 */
+  --c-text-faint: #B8AFA9;  /* 弱化文字 */
+  --c-line: #EDE4DE;        /* 细分割线 */
+  --c-danger: #C97B74;      /* 柔红（删除/警告，不用刺眼红） */
+  --c-danger-soft: #F7E9E7;
+  --c-star: #E5B96F;        /* 星评分 */
+  --c-level-light: #A8BBA8; /* 轻度=绿 */
+  --c-level-mid: #D9BC8A;   /* 中度=杏 */
+  --c-level-high: #C97B74;  /* 重度=柔红 */
+
+  /* ---- 字体 ---- */
+  --font-title: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+  --font-body: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  --fs-hero: 26px;
+  --fs-title: 20px;
+  --fs-sub: 16px;
+  --fs-body: 14px;
+  --fs-small: 12px;
+  --fs-tiny: 11px;
+
+  /* ---- 圆角 ---- */
+  --r-card: 20px;
+  --r-mid: 14px;
+  --r-small: 10px;
+  --r-pill: 999px;
+
+  /* ---- 阴影（柔和弥散） ---- */
+  --shadow-card: 0 6px 24px rgba(180, 150, 140, 0.12);
+  --shadow-float: 0 10px 34px rgba(180, 150, 140, 0.20);
+  --shadow-phone: 0 24px 80px rgba(120, 95, 88, 0.28);
+
+  /* ---- 间距 ---- */
+  --sp-page: 20px;          /* 页面左右边距 */
+  --sp-card: 18px;          /* 卡片内边距 */
+  --sp-gap: 14px;           /* 卡片间距 */
+
+  /* ---- 手机壳 ---- */
+  --phone-w: 390px;
+  --phone-h: 844px;
+  --tabbar-h: 62px;
+}

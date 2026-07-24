@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>内观坐标 · 看清情绪的坐标，找回自己的方向</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="phone">
+    <div id="screen"></div>
+    <div id="tabbar"></div>
+    <div id="toast"></div>
+  </div>
+
+  <!-- 内容层（= 未来后台 CMS） -->
+  <script src="js/data/contents.js"></script>
+  <script src="js/data/quizzes.js"></script>
+  <script src="js/data/decisions.js"></script>
+  <script src="js/data/scriptsLib.js"></script>
+  <script src="js/data/services.js"></script>
+  <script src="js/data/assessments.js"></script>
+
+  <!-- 核心层 -->
+  <script src="js/core/store.js"></script>
+  <script src="js/core/lock.js"></script>
+  <script src="js/core/router.js"></script>
+
+  <!-- 引擎层 -->
+  <script src="js/engine/quiz.js"></script>
+  <script src="js/engine/stats.js"></script>
+
+  <!-- UI 组件 -->
+  <script src="js/ui.js"></script>
+
+  <!-- 页面层 -->
+  <script src="js/pages/auth.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/rescue.js"></script>
+  <script src="js/pages/growth.js"></script>
+  <script src="js/pages/decide.js"></script>
+  <script src="js/pages/community.js"></script>
+  <script src="js/pages/me.js"></script>
+  <script src="js/pages/assess.js"></script>
+  <script src="js/pages/admin.js"></script>
+
+  <script>
+    /* 路由注册表 */
+    (function () {
+      var P = NGZ.pages;
+      [
+        'login', 'unlock', 'home',
+        'rescue', 'quiz', 'quizResult', 'nocontact', 'treehole',
+        'assess', 'assessQuiz', 'assessResult',
+        'growth', 'checkin', 'valueBook', 'boundary',
+        'decide', 'decision', 'decisionResult', 'scripts', 'ledger',
+        'community', 'service', 'booking',
+        'me', 'lockSetting', 'records', 'myBookings',
+        'admin', 'adminBookings', 'adminContent'
+      ].forEach(function (name) {
+        if (P[name]) NGZ.router.register(name, P[name]);
+      });
+      NGZ.router.start();
+    })();
+  </script>
+</body>
+</html>
